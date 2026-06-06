@@ -4,7 +4,7 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   modules: [
     '@nuxt/content',
-    '@nuxtjs/tailwindcss'
+    '@nuxtjs/tailwindcss',
   ],
   content: {
     experimental: { nativeSqlite: true },
@@ -27,5 +27,7 @@ export default defineNuxtConfig({
         },
       ],
     }
-  }
+  },
+  css: [    '@/assets/css/main.css',
+  ],
 })

@@ -1,0 +1,11 @@
+:root {
+  --color-primary: #3b5d8f;
+  --color-secondary: #6688cc;
+  --color-thirdary: #acbfe6;
+}
+
+html {
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
